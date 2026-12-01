@@ -24,6 +24,9 @@ public class TestListener implements ITestListener {
 
         test.set(extentTest);
     }
+ public record Employee (String name,int age){}
+
+
 
     @Override
     public void onTestSuccess(ITestResult result) {
