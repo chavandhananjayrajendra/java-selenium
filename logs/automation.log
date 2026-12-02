@@ -1,0 +1,30 @@
+22:54:25 INFO  BaseTest - Test: Verify homepage title
+22:54:25 INFO  BaseTest - Homepage title verified successfully
+22:54:25 INFO  BaseTest - Test: Verify homepage title
+22:54:25 INFO  BaseTest - Homepage title verified successfully
+22:54:30 INFO  BaseTest - Test: Verify homepage title
+22:54:30 INFO  BaseTest - Homepage title verified successfully
+22:54:31 INFO  BaseTest - Test: Verify logo
+22:54:31 INFO  BaseTest - Test: Verify logo
+22:54:31 INFO  BaseTest - Logo verified successfully
+22:54:32 INFO  BaseTest - Logo verified successfully
+22:54:37 INFO  BaseTest - Test: Verify navigation menu
+22:54:37 INFO  BaseTest - Navigation menu verified successfully
+22:54:38 INFO  BaseTest - Test: Verify navigation menu
+22:54:40 INFO  BaseTest - Test: Verify logo
+22:54:40 INFO  BaseTest - Logo verified successfully
+22:54:41 INFO  BaseTest - Navigation menu verified successfully
+22:54:43 INFO  BaseTest - Test: Verify product listing
+22:54:44 INFO  BaseTest - Product listing verified successfully
+22:54:44 INFO  BaseTest - Test: Verify product listing
+22:54:48 INFO  BaseTest - Product listing verified successfully
+22:54:51 INFO  BaseTest - Test: Verify Products navigation
+22:54:52 INFO  BaseTest - Test: Verify navigation menu
+22:54:54 INFO  BaseTest - Products navigation verified successfully
+22:54:54 INFO  BaseTest - Test: Verify Products navigation
+22:54:55 INFO  BaseTest - Navigation menu verified successfully
+22:55:00 INFO  BaseTest - Products navigation verified successfully
+22:55:02 INFO  BaseTest - Test: Verify product listing
+22:55:02 INFO  BaseTest - Product listing verified successfully
+22:55:09 INFO  BaseTest - Test: Verify Products navigation
+22:55:13 INFO  BaseTest - Products navigation verified successfully
